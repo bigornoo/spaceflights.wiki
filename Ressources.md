@@ -3,7 +3,7 @@
 ## Donnees
 
 * https://api.nasa.gov/
-Un tax d'API interessantes, pas sur qu'il y ait des donnees de vols
+Un tas d'API interessantes, pas sur qu'il y ait des donnees de vols
 
 * https://www.spaceflightnewsapi.net/
 
