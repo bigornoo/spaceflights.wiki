@@ -1,6 +1,6 @@
-# Intersting resources
+# Ressources interessantes
 
-## Space data
+## Donnees
 
 * https://api.nasa.gov/
 Un tax d'API interessantes, pas sur qu'il y ait des donnees de vols
@@ -13,7 +13,7 @@ Probablement la seule dont on aurait besoin: vols, vehicules, ...
 * https://thespacedevs.com/snapi
 Plutot news que donnees de lancement mais ptet interessante
 
-## Python module
+## Module Python
 
 * https://developers.google.com/calendar/quickstart/python
 J'ai pas trop lu mais ca a l'air le truc officiel pour taper sur google cal
