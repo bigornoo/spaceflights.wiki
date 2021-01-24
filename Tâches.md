@@ -1,0 +1,9 @@
+- trouver source infos (json, ..)
+- parse  : 
+	- quel véhicule ?
+	- la date
+	- l’heure
+	- payload
+	- agence 
+	- lien vers vidéo
+- calendrier public Google
